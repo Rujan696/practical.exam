@@ -1,0 +1,476 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      header {
+        display: flex;
+        height: 70px;
+        width: 100%;
+        /* background-color: aquamarine; */
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 8%;
+         /* position: fixed;  */
+      }
+      .nav-1 {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        font-size: 20px;
+        /* padding: 0px -10px; */
+        
+      }
+      .button-1 {
+        padding: 7px 10px;
+        border-radius: 20%;
+        background-color: blue;
+        color: white;
+        border: none;
+      }
+      .button-1:hover {
+        background-color: gray;
+        cursor: pointer;
+        transition: 3s;
+      }
+      .sec-1 {
+        /* border: 1px solid black; */
+        margin-top: 30px;
+        padding: 0 8%;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .para-div {
+        width: 50%;
+        /* border: 1px solid green; */
+        /* text-align: center; */
+      }
+      .heading {
+        color: blue;
+      }
+      .text-1 {
+        font-size: 60px;
+        font-weight: bolder;
+        margin-top: 10px;
+      }
+      .text-2 {
+        width: 480px;
+        font-size: 20px;
+        /* margin-bottom: 20px; */
+        /* border: 1px solid red; */
+        margin-top: 20px;
+      }
+      .button-2{
+        margin-top: 40px;
+        background-color: blue;
+        color: white;
+        padding: 10px 10px;
+        border: none;
+        border-radius: 25px;
+        font-size: 20px;
+      }
+      .button-2:hover{
+        background-color: gray;
+        cursor: pointer;
+        transition: 3s;
+        box-shadow: 0px 16px 16px 16px;
+      }
+      .img-div{
+        display: flex;
+        /* padding: 0px 10%; */
+        border-radius: 10%;
+        overflow: hidden;
+      }
+      .feature-text{
+        font-size: 50px;
+        text-align: center;
+        margin-top: 30px;
+        font-weight: bolder;
+      }
+      .line{
+        height: 2px;
+        width: 100px;
+        border: 1px solid black;
+        margin: auto;
+        margin-top: 5px;
+        background-color: black;
+      }
+      .main-div-1{
+        /* border: 1px solid black; */
+        margin-top: 30px;
+        height: 100vh;
+       
+      }
+      .inner-div-1{
+        padding: 0 8%;
+        display: flex;
+        justify-content: space-between;
+
+      }
+      
+
+      
+      .card-1{
+        border: 1px solid black;
+        width: 20%;
+        /* text-align: center; */
+        padding: 2% 4%;
+        /* display: flex; */
+        border-radius: 20px;
+      }
+
+      .card-1:hover{
+        background-color: rgba(119, 136, 153, 0.132);
+
+      }
+      .inner-div-2{
+         padding: 0 8%;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+
+
+      }
+      .about-text{
+        font-size: 50px;
+        text-align: center;
+        font-weight: bolder;
+        margin-top: 40px;
+      }
+      .main-div-2{
+        /* border: 1px solid black; */
+        display: flex;
+        padding: 0 8%;
+        margin-top: 20px;
+        height: 100vh;
+      }
+
+      .inner-div-3{
+        width: 15%;
+        font-size: 30px;
+        font-weight: bolder;
+        line-height: 1.9;
+        
+      }
+
+       .inner-div-4{
+       width: 85%;
+       font-size: 30px;
+       line-height: 1.4;
+       text-align: justify;
+      }
+
+    .traders-text{
+      font-size: 50px;
+      text-align: center;
+      font-weight: bolder;
+    }
+      .main-div-3{
+        /* border: 1px solid black; */
+        padding: 0 8%;
+        display: flex;
+        justify-content: center;
+        
+      }
+      .inner-div-5{
+        display: flex;
+        margin-top: 30px;
+        gap: 15px;
+      }
+      .card-3{
+       text-align: center;
+       width: 25%;
+       border: 1px solid grey;
+       border-radius:10% 10% 0% 0% ;
+       /* margin-bottom: 10px; */
+      }
+      .skills-text{
+        font-size: 50px;
+       text-align: center;
+       font-weight: bolder;
+       margin-top: 30px;
+      }
+      .skills-div{
+        font-size: 50px;
+        text-align: center;
+        font-weight: bolder;
+        margin-top: 190px;
+      }
+      .main-div-4{
+        /* border: 1px solid black; */
+        height: 50vh;
+        /* display: flex; */
+        padding: 0 8%;
+        /* margin-top: 90px; */
+        
+        
+      }
+      .inner-div-6{
+        display: flex;
+        /* gap: 50px; */
+        justify-content: space-between;
+        margin-bottom: 50px;
+        margin-top: 30px;
+        /* align-content: center; */
+      }
+      .inner-analysis-div{
+        width: 300px;
+        background-color:gray;
+        border: 2px solid grey;
+        
+        
+      }
+      .iner-analysis-div-1{
+        width:250px;
+        background-color: blue;
+        border: 2px solid blue ;
+      }
+      .inner-div-7{
+        display: flex;
+        /* gap: 50px; */
+        justify-content: space-between;
+       
+        
+      }
+
+      .pricing-text{
+        font-size: 50px;
+        text-align: center;
+        font-weight: bolder;
+        margin-top: 50px;
+        /* height: 90vh; */
+      }
+      .main-div-5{
+        /* border: 1px solid black; */
+        display: flex;
+        justify-content: space-between;
+        padding: 0 8%;
+        margin-top: 30px;
+        /* height: 90vh; */
+        
+      }
+      .free-text-div{
+       border: 1px solid grey;
+      }
+      .unorder-list{
+        margin-top: 30px;
+        
+      }
+      .traders-text{
+        font-size: 50px;
+        text-align: center;
+        font-weight: bolder;
+        margin-top: 150px;
+        /* height: 50vh; */
+      }
+      .main-div-6{
+        /* border: 1px solid black; */
+        display: flex;
+        padding: 0 8%;
+        justify-content: space-between;
+        /* text-align: center; */
+        
+        /* justify-content: center; */
+        margin-top: 30px;
+        height: 50vh;
+        
+      }
+      
+      
+      .text-img-div{
+        display: flex;
+        margin-top: 20px;
+      }
+      .profile-pic{
+        position: relative;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        margin-left: 10px;
+      }
+      .profile-pic img{
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+      }
+      .profile-pic img:hover{
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+       border: 5px solid blue ;
+      }
+      .checkmark{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        background-color: white;
+        color: blue;
+        font-size: 12px;
+        padding: 2px 3px;
+        border-radius: 50%;
+        border: 1px solid #ccc;
+      }
+      .background-color-section{
+        /* border: 1px solid black; */
+        background-color: #F7F4FD;
+        height: 100VH;
+        margin-top: 30PX;
+      }
+      .img-youtube-icone-div{
+        position: relative;
+        height: 400px;
+        width: 900px;
+      }
+      .crypto-img-div{
+        width: 100%;
+        height: 100%;
+        border-radius: 10%;
+        margin-left: 200px;
+        margin-top: 30px;
+
+      }
+      .youtube-img-div{
+        position: absolute;
+        bottom: 150px;
+        right: 230px;
+        
+        
+        background-color: white;
+        color: blue;
+        font-size: 12px;
+        /* padding: 2px 3px; */
+        /* border-radius: 50%; */
+        
+       
+      }
+      .line-height{
+        border: 1px solid blue;
+        height: 2px;
+        width: 100px;
+        background-color:blue;
+        margin: auto;
+        
+      }
+
+      .article-sec-div{
+        /* border: 1px solid black; */
+        margin-top: 30px;
+        height: 100vh;
+        display: flex;
+        /* padding: 0 8%; */
+        /* justify-content: space-between; */
+        /* margin: auto; */
+        justify-content: center;
+        gap: 40px;
+        
+      }
+      .card-2{
+        border: 1px solid black;
+        width: 19%;
+        height: 70vh ;
+        background-color:white;
+        border-radius: 5%
+        
+      }
+      .inner-article-sec-div{
+        position: relative;
+        height: 250px;
+        width: 240.57px;
+        
+       
+      }
+      .article-crypto-img{
+        height: 100%;
+        width: 100%;
+        border-radius: 10%;
+       margin-left: 10px;
+       margin-top: 50px;
+        
+      }
+      .client-text{
+        font-size: 50px;
+        font-weight: bolder;
+        text-align: center;
+      }
+      .line-height-2{
+        border: 1px solid black;
+        height: 2px;
+        width: 100px;
+        background-color:black;
+        margin: auto;
+        margin-top: 5px;
+
+      }
+      .main-div-7{
+        /* border: 1px solid black; */
+        height: 50vh;
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+      .card-4{
+        border: 1px solid black;
+        height: 160px;
+        width: 188px;
+        background-color: #F2EFFC;
+        border-radius: 10%;
+        margin-top: 20px;
+      }
+      .card-4:hover{
+        background-color: white;
+      }
+       .main-div-8{
+        display: flex;
+        padding: 0 7%;
+        justify-content: space-between;
+      } 
+      .card-5{
+        border: 1px solid black;
+        width: 50%;
+       background-color: #F4F4F4;
+
+
+       
+      }
+      form{
+        padding: 10% 10%;
+      }
+      .main-div-9{
+        margin-top: 50px;
+      }
+      .last-footer{
+        /* border: 1px solid black; */
+        display: flex;
+        padding: 0 7%;
+        justify-content: space-between;
+        /* gap: 40px; */
+        /* height: 50vh; */
+        align-items: center;
+        margin-top: 30px;
+      }
+      .footer-para{
+        display: flex;
+        gap: 20px;
+        /* align-items: center; */
+        margin-top: 20px;
+      }
+      .inner-footer-div{
+        display: flex;
+        gap: 30px;
+        /* background-color: #727272; */
+      }
+      .card-7{
+        /* border: 1px solid black;
+        width: 50px; 
+        height: 50px; */
+        display: flex;
+        gap: 20px;
+        /* background-color: #727272; */
+        margin-top: 20px;
+        
+      }
+      /* .card-7:hover{
+        /* background-color: #727272; */
+       */
